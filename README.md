@@ -5,7 +5,7 @@
 Finds groups among 440 wholesale customers from what they buy in a year, without being told what kind of
 business they are.
 
-![Customer segmentation app](docs/app.png)
+![Changing what a customer buys moves them to another segment](docs/demo.gif)
 
 ## Results
 
